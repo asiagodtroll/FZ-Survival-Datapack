@@ -4,24 +4,44 @@
         "on_placed_solid": {
             "trigger": "minecraft:placed_block",
             "conditions": {
-                "location": [
-                    {
-                        "condition": "minecraft:reference",
-                        "name": "fzsd:is_real_player"
-                    },
-                    {
-                        "condition": "minecraft:inverted",
-                        "term": 
+                "location": {
+                    "type": "minecraft:all_of",
+                    "terms": [
                         {
-                            "condition": "minecraft:location_check",
-                            "predicate": {
-                                "block": {
-                                    "blocks": "#fzsd:placed_liquid_ignore"
+                            "type": "minecraft:inverted",
+                            "term": {
+                                "type": "minecraft:any_of",
+                                "terms": [
+                                    {
+                                        "type": "minecraft:entity_properties",
+                                        "entity": "this",
+                                        "predicate": {
+                                            "team": "fzsd.module.scoreboard.fake"
+                                        }
+                                    },
+                                    {
+                                        "type": "minecraft:entity_properties",
+                                        "entity": "this",
+                                        "predicate": {
+                                            "team": "fzsd.module.scoreboard.shadow"
+                                        }
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "type": "minecraft:inverted",
+                            "term": {
+                                "type": "minecraft:location_check",
+                                "predicate": {
+                                    "block": {
+                                        "blocks": "#fzsd:placed_liquid_ignore"
+                                    }
                                 }
                             }
                         }
-                    }
-                ]
+                    ]
+                }
             }
         }
     },

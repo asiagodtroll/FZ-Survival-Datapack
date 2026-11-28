@@ -4,12 +4,28 @@
         "on_villager_trade": {
             "trigger": "minecraft:villager_trade",
             "conditions": {
-                "player": [
-                    {
-                        "condition": "minecraft:reference",
-                        "name": "fzsd:is_real_player"
+                "player": {
+                    "type": "minecraft:inverted",
+                    "term": {
+                        "type": "minecraft:any_of",
+                        "terms": [
+                            {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "team": "fzsd.module.scoreboard.fake"
+                                }
+                            },
+                            {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "team": "fzsd.module.scoreboard.shadow"
+                                }
+                            }
+                        ]
                     }
-                ]
+                }
             }
         }
     },

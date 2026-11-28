@@ -1,8 +1,8 @@
 {
-    "condition": "minecraft:any_of",
+    "type": "minecraft:any_of",
     "terms": [
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.diamond_axe": {
@@ -11,7 +11,7 @@
             }
         },
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.diamond_hoe": {
@@ -20,7 +20,7 @@
             }
         },
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.diamond_pickaxe": {
@@ -29,7 +29,7 @@
             }
         },
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.diamond_shovel": {
@@ -38,7 +38,7 @@
             }
         },
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.diamond_sword": {
@@ -47,7 +47,7 @@
             }
         },
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.golden_axe": {
@@ -56,7 +56,7 @@
             }
         },
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.golden_hoe": {
@@ -65,7 +65,7 @@
             }
         },
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.golden_pickaxe": {
@@ -74,7 +74,7 @@
             }
         },
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.golden_shovel": {
@@ -83,7 +83,7 @@
             }
         },
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.golden_sword": {
@@ -92,7 +92,7 @@
             }
         },
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.iron_axe": {
@@ -101,7 +101,7 @@
             }
         },
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.iron_hoe": {
@@ -110,7 +110,7 @@
             }
         },
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.iron_pickaxe": {
@@ -119,7 +119,7 @@
             }
         },
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.iron_shovel": {
@@ -128,7 +128,7 @@
             }
         },
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.iron_sword": {
@@ -137,7 +137,7 @@
             }
         },
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.netherite_axe": {
@@ -146,7 +146,7 @@
             }
         },
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.netherite_hoe": {
@@ -155,7 +155,7 @@
             }
         },
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.netherite_pickaxe": {
@@ -164,7 +164,7 @@
             }
         },
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.netherite_shovel": {
@@ -173,7 +173,7 @@
             }
         },
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.netherite_sword": {
@@ -182,7 +182,7 @@
             }
         },
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.shears": {
@@ -191,7 +191,7 @@
             }
         },
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.stone_axe": {
@@ -200,7 +200,7 @@
             }
         },
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.stone_hoe": {
@@ -209,7 +209,7 @@
             }
         },
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.stone_pickaxe": {
@@ -218,7 +218,7 @@
             }
         },
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.stone_shovel": {
@@ -227,7 +227,7 @@
             }
         },
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.stone_sword": {
@@ -236,7 +236,7 @@
             }
         },
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.wooden_axe": {
@@ -245,7 +245,7 @@
             }
         },
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.wooden_hoe": {
@@ -254,7 +254,7 @@
             }
         },
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.wooden_pickaxe": {
@@ -263,7 +263,7 @@
             }
         },
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.wooden_shovel": {
@@ -272,7 +272,7 @@
             }
         },
         {
-            "condition": "minecraft:entity_scores",
+            "type": "minecraft:entity_scores",
             "entity": "this",
             "scores": {
                 "fzsd.event.used_tool.wooden_sword": {

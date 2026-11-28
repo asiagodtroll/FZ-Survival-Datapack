@@ -4,20 +4,41 @@
         "on_placed_liquid": {
             "trigger": "minecraft:placed_block",
             "conditions": {
-                "location": [
-                    {
-                        "condition": "minecraft:reference",
-                        "name": "fzsd:is_real_player"
-                    },
-                    {
-                        "condition": "minecraft:location_check",
-                        "predicate": {
-                            "block": {
-                                "blocks": "#fzsd:placed_liquid_ignore"
+                "location": {
+                    "type": "minecraft:all_of",
+                    "terms": [
+                        {
+                            "type": "minecraft:inverted",
+                            "term": {
+                                "type": "minecraft:any_of",
+                                "terms": [
+                                    {
+                                        "type": "minecraft:entity_properties",
+                                        "entity": "this",
+                                        "predicate": {
+                                            "team": "fzsd.module.scoreboard.fake"
+                                        }
+                                    },
+                                    {
+                                        "type": "minecraft:entity_properties",
+                                        "entity": "this",
+                                        "predicate": {
+                                            "team": "fzsd.module.scoreboard.shadow"
+                                        }
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "type": "minecraft:location_check",
+                            "predicate": {
+                                "block": {
+                                    "blocks": "#fzsd:placed_liquid_ignore"
+                                }
                             }
                         }
-                    }
-                ]
+                    ]
+                }
             }
         }
     },

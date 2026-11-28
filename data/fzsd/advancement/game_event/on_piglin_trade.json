@@ -4,16 +4,36 @@
         "on_piglin_trade": {
             "trigger": "minecraft:thrown_item_picked_up_by_entity",
             "conditions": {
-                "player": [
-                    {
-                        "condition": "minecraft:reference",
-                        "name": "fzsd:is_real_player"
+                "player": {
+                    "type": "minecraft:inverted",
+                    "term": {
+                        "type": "minecraft:any_of",
+                        "terms": [
+                            {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "team": "fzsd.module.scoreboard.fake"
+                                }
+                            },
+                            {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "team": "fzsd.module.scoreboard.shadow"
+                                }
+                            }
+                        ]
                     }
-                ],
+                },
                 "entity": {
-                    "minecraft:entity_type": "minecraft:piglin",
-                    "flags": {
-                        "is_baby": false
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:entity_type": "minecraft:piglin",
+                        "flags": {
+                            "is_baby": false
+                        }
                     }
                 }
             }

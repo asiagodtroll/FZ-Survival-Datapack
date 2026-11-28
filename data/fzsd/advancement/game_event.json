@@ -1,6 +1,6 @@
 {
     "criteria": {
-        "root":{
+        "root": {
             "trigger": "minecraft:impossible"
         }
     }

@@ -4,14 +4,34 @@
         "on_shears_used_on_entity": {
             "trigger": "minecraft:player_interacted_with_entity",
             "conditions": {
-                "player": [
-                    {
-                        "condition": "minecraft:reference",
-                        "name": "fzsd:is_real_player"
+                "player": {
+                    "type": "minecraft:inverted",
+                    "term": {
+                        "type": "minecraft:any_of",
+                        "terms": [
+                            {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "team": "fzsd.module.scoreboard.fake"
+                                }
+                            },
+                            {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "team": "fzsd.module.scoreboard.shadow"
+                                }
+                            }
+                        ]
                     }
-                ],
+                },
                 "entity": {
-                    "minecraft:entity_type": "#fzsd:shearable"
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:entity_type": "#fzsd:shearable"
+                    }
                 },
                 "item": {
                     "items": "#fzsd:tool/shears"

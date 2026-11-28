@@ -4,25 +4,46 @@
         "on_entered_nether_portal": {
             "trigger": "minecraft:changed_dimension",
             "conditions": {
-                "player": [
-                    {
-                        "condition": "minecraft:reference",
-                        "name": "fzsd:is_real_player"
-                    },
-                    {
-                        "condition": "minecraft:entity_properties",
-                        "entity": "this",
-                        "predicate": {
-                            "location": {
-                                "block": {
-                                    "blocks": [
-                                        "minecraft:nether_portal"
-                                    ]
+                "player": {
+                    "type": "minecraft:all_of",
+                    "terms": [
+                        {
+                            "type": "minecraft:inverted",
+                            "term": {
+                                "type": "minecraft:any_of",
+                                "terms": [
+                                    {
+                                        "type": "minecraft:entity_properties",
+                                        "entity": "this",
+                                        "predicate": {
+                                            "team": "fzsd.module.scoreboard.fake"
+                                        }
+                                    },
+                                    {
+                                        "type": "minecraft:entity_properties",
+                                        "entity": "this",
+                                        "predicate": {
+                                            "team": "fzsd.module.scoreboard.shadow"
+                                        }
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "type": "minecraft:entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "location": {
+                                    "block": {
+                                        "blocks": [
+                                            "minecraft:nether_portal"
+                                        ]
+                                    }
                                 }
                             }
                         }
-                    }
-                ]
+                    ]
+                }
             }
         }
     },

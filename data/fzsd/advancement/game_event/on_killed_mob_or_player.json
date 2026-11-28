@@ -4,24 +4,38 @@
         "on_killed_mob_or_player": {
             "trigger": "minecraft:player_killed_entity",
             "conditions": {
-                "player": [
-                    {
-                        "condition": "minecraft:reference",
-                        "name": "fzsd:is_real_player"
-                    }
-                ],
-                "entity": [
-                    {
-                        "condition": "minecraft:inverted",
-                        "term": {
-                            "condition": "minecraft:entity_properties",
-                            "entity": "this",
-                            "predicate": {
-                                "minecraft:entity_type": "#fzsd:ignore_on_player_killed_entity"
+                "player": {
+                    "type": "minecraft:inverted",
+                    "term": {
+                        "type": "minecraft:any_of",
+                        "terms": [
+                            {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "team": "fzsd.module.scoreboard.fake"
+                                }
+                            },
+                            {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "team": "fzsd.module.scoreboard.shadow"
+                                }
                             }
+                        ]
+                    }
+                },
+                "entity": {
+                    "type": "minecraft:inverted",
+                    "term": {
+                        "type": "minecraft:entity_properties",
+                        "entity": "this",
+                        "predicate": {
+                            "minecraft:entity_type": "#fzsd:ignore_on_player_killed_entity"
                         }
                     }
-                ]
+                }
             }
         }
     },

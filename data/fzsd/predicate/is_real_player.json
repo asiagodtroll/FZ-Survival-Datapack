@@ -1,7 +1,22 @@
 {
-    "condition": "minecraft:inverted",
+    "type": "minecraft:inverted",
     "term": {
-        "condition": "minecraft:reference",
-        "name": "fzsd:not_real_player"
+        "type": "minecraft:any_of",
+        "terms": [
+            {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                    "team": "fzsd.module.scoreboard.fake"
+                }
+            },
+            {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                    "team": "fzsd.module.scoreboard.shadow"
+                }
+            }
+        ]
     }
 }
